@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page Title -->
+  <title>Marvel Universe — Фільми</title>
+  <meta name="description" content="Фільми кіновсесвіту Marvel по фазах — хронологія MCU.">
+  <!-- Favicon -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Page hero */
+    .page-hero {
+      padding: 140px 2rem 5rem;
+      background:
+        radial-gradient(ellipse at 70% 40%, rgba(230,36,41,0.12) 0%, transparent 60%),
+        linear-gradient(180deg, #0a0a0a 0%, #160404 100%);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="logo-box">MARVEL</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Головна</a></li>
+        <li><a href="heroes.html"><i class="fas fa-mask"></i> Герої</a></li>
+        <li><a href="movies.html" class="active"><i class="fas fa-film"></i> Фільми</a></li>
+        <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+        <li><a href="author.html"><i class="fas fa-user"></i> Автор</a></li>
+      </ul>
+    </nav>
+    <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <p class="section-tag">Кіновсесвіт Marvel</p>
+    <h1><span style="color:var(--red);">Фільми</span> MCU</h1>
+    <p style="color:var(--gray-light);max-width:500px;margin:1rem auto 0;">
+      Хронологія фаз від Iron Man (2008) до сьогодні
+    </p>
+  </div>
+
+  <!-- ===== MOVIES SLIDER ===== -->
+  <section class="movies-section">
+    <div class="section-header reveal">
+      <p class="section-tag">Фаза 1</p>
+      <h2 class="section-title">Початок Всесвіту</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="movies-slider-wrapper reveal">
+      <div class="movies-slider">
+        <div class="movie-card">
+          <div class="movie-poster" style="background:linear-gradient(135deg,#2a0a0a,#5a1010);">
+            🦾<span class="movie-year">2008</span>
+          </div>
+          <div class="movie-info">
+            <p class="movie-title">Iron Man</p>
+            <p class="movie-phase">Фаза 1</p>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster" style="background:linear-gradient(135deg,#0a1a0a,#104010);">
+            💚<span class="movie-year">2008</span>
+          </div>
+          <div class="movie-info">
+            <p class="movie-title">The Incredible Hulk</p>
+            <p class="movie-phase">Фаза 1</p>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster" style="background:linear-gradient(135deg,#0a0a2a,#10104a);">
+            🦸<span class="movie-year">2010</span>
+          </div>
+          <div class="movie-info">
+            <p class="movie-title">Iron Man 2</p>
+            <p class="movie-phase">Фаза 1</p>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster" style="background:linear-gradient(135deg,#1a1505,#3d3210);">
+            ⚡<span class="movie-year">2011</span>
+          </div>
+          <div class="movie-info">
+            <p class="movie-title">Thor</p>
+            <p class="movie-phase">Фаза 1</p>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster" style="background:linear-gradient(135deg,#0a0a1a,#0a1a3d);">
+            🛡️<span class="movie-year">2011</span>
+          </div>
+          <div class="movie-info">
+            <p class="movie-title">Captain America</p>
+            <p class="movie-phase">Фаза 1</p>
+          </div>
+        </div>
+        <div class="movie-card">
+          <div class="movie-poster" style="background:linear-gradient(135deg,#1a0a0a,#400a0a);">
+            🌟<span class="movie-year">2012</span>
+          </div>
+          <div class="movie-info">
+            <p class="movie-title">The Avengers</p>
+            <p class="movie-phase">Фаза 1</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slider Controls -->
+    <div class="slider-controls">
+      <button class="slider-btn prev" aria-label="Попередній"><i class="fas fa-chevron-left"></i></button>
+      <button class="slider-btn next" aria-label="Наступний"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- ===== TIMELINE ===== -->
+  <section class="timeline-section">
+    <div class="section-header reveal">
+      <p class="section-tag">Хронологія</p>
+      <h2 class="section-title">Фази MCU</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <p class="timeline-phase">2008 — 2012</p>
+          <h3 class="timeline-title">Фаза 1</h3>
+          <p class="timeline-desc">Народження Кіновсесвіту Marvel. Iron Man, Thor, Captain America і перші Месники об'єднуються проти Локі.</p>
+        </div>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div style="flex:1"></div>
+        <div class="timeline-content">
+          <p class="timeline-phase">2013 — 2015</p>
+          <h3 class="timeline-title">Фаза 2</h3>
+          <p class="timeline-desc">Розширення всесвіту: Стражі Галактики, Ant-Man і протистояння Месників з Гідрою та Альтроном.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <p class="timeline-phase">2016 — 2019</p>
+          <h3 class="timeline-title">Фаза 3</h3>
+          <p class="timeline-desc">Громадянська війна Месників, Безмежна війна та Фінал. Танос збирає Каміння Нескінченності.</p>
+        </div>
+        <div style="flex:1"></div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div style="flex:1"></div>
+        <div class="timeline-content">
+          <p class="timeline-phase">2021 — тепер</p>
+          <h3 class="timeline-title">Фаза 4 — 6</h3>
+          <p class="timeline-desc">Мультивсесвіт відкривається: Доктор Стрендж, Людина-Павук, Вандавіжн та нові герої вступають в гру.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== ACCORDION FAQ ===== -->
+  <section class="faq-section">
+    <div class="section-header reveal">
+      <p class="section-tag">Питання</p>
+      <h2 class="section-title">Часті запитання</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Accordion -->
+    <div class="accordion">
+      <div class="accordion-item reveal">
+        <button class="accordion-header">
+          <span class="accordion-question">З якого фільму починати дивитися MCU?</span>
+          <i class="fas fa-plus accordion-icon"></i>
+        </button>
+        <div class="accordion-body">
+          <p>Найкраще починати з "Iron Man" (2008) — це перший фільм MCU, який заклав основу всього всесвіту. Після нього рекомендується дивитись у порядку виходу або за хронологічним порядком подій.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header">
+          <span class="accordion-question">Скільки фільмів у кіновсесвіті Marvel?</span>
+          <i class="fas fa-plus accordion-icon"></i>
+        </button>
+        <div class="accordion-body">
+          <p>Станом на 2024 рік кіновсесвіт Marvel налічує понад 33 офіційних фільми, розподілених по 5 фазах. Також існують численні серіали на Disney+, які є частиною канону MCU.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header">
+          <span class="accordion-question">Що таке Мультивсесвіт у Marvel?</span>
+          <i class="fas fa-plus accordion-icon"></i>
+        </button>
+        <div class="accordion-body">
+          <p>Мультивсесвіт — це концепція паралельних реальностей та альтернативних таймлайнів. Уперше він був розкритий у "Людина-Павук: Додому" та "Доктор Стрендж у мультивсесвіті безумства".</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header">
+          <span class="accordion-question">Хто такий Канг Завойовник?</span>
+          <i class="fas fa-plus accordion-icon"></i>
+        </button>
+        <div class="accordion-body">
+          <p>Канг — головний антагоніст Фаз 4–6 MCU. Це мандрівник у часі з майбутнього, який існує у незліченних варіантах у різних часових лініях. Він є загрозою для всього мультивсесвіту.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-logo">MARVEL</div>
+    <nav class="footer-nav">
+      <a href="index.html">Головна</a>
+      <a href="heroes.html">Герої</a>
+      <a href="movies.html">Фільми</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="author.html">Автор</a>
+    </nav>
+    <div style="margin-bottom:1.5rem;">
+      <a href="https://www.instagram.com/marvelstudios/" target="_blank" class="social-btn">
+        <i class="fab fa-instagram"></i> &nbsp;Instagram Marvel
+      </a>
+    </div>
+    <p class="footer-copy">&copy; 2025 Marvel Fan Site &mdash; <a href="author.html">Студент Прізвище</a></p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+</body>
+</html>

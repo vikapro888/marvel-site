@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Main Title -->
+  <title>Marvel Universe — Головна</title>
+  <meta name="description" content="Офіційний фан-сайт всесвіту Marvel. Герої, фільми, комікси.">
+  <!-- Favicon -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a href="index.html" class="logo">
+      <span class="logo-box">MARVEL</span>
+    </a>
+
+    <!-- Main Navigation -->
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html" class="active"><i class="fas fa-home"></i> Головна</a></li>
+        <li><a href="heroes.html"><i class="fas fa-mask"></i> Герої</a></li>
+        <li><a href="movies.html"><i class="fas fa-film"></i> Фільми</a></li>
+        <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+        <li><a href="author.html"><i class="fas fa-user"></i> Автор</a></li>
+      </ul>
+    </nav>
+
+    <!-- Burger Menu Button -->
+    <button class="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+  <!-- END HEADER -->
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Ласкаво просимо до</p>
+      <h1 class="hero-title"><span>Marvel</span> Universe</h1>
+      <p class="hero-subtitle">
+        Поринь у світ супергероїв, де сміливість, відвага і дружба рятують всесвіт від найтемніших загроз.
+      </p>
+      <div class="hero-cta">
+        <a href="heroes.html" class="btn btn-primary"><i class="fas fa-mask"></i> &nbsp;Герої</a>
+        <a href="movies.html" class="btn btn-secondary"><i class="fas fa-film"></i> &nbsp;Фільми</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">SCROLL</div>
+  </section>
+  <!-- END HERO -->
+
+  <!-- ===== FEATURED HEROES ===== -->
+  <section class="heroes-section">
+    <div class="section-header reveal">
+      <p class="section-tag">Всесвіт Marvel</p>
+      <h2 class="section-title">Найвідоміші герої</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Heroes Grid -->
+    <div class="heroes-grid">
+
+      <!-- Iron Man -->
+      <div class="hero-card reveal">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#1a0a0a,#3d1010);">🦾</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Залізна Людина</h3>
+          <p class="hero-card-alias">Tony Stark</p>
+          <p class="hero-card-desc">Геніальний винахідник у броні з дугоподібним реактором, засновник Месників.</p>
+          <span class="hero-card-tag">Фаза 1</span>
+        </div>
+      </div>
+
+      <!-- Spider-Man -->
+      <div class="hero-card reveal">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#0a0a2a,#1a1a5a);">🕷️</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Людина-Павук</h3>
+          <p class="hero-card-alias">Peter Parker</p>
+          <p class="hero-card-desc">Нью-йоркський студент з надздібностями павука, захисник сусіднього кварталу.</p>
+          <span class="hero-card-tag">Фаза 3</span>
+        </div>
+      </div>
+
+      <!-- Captain America -->
+      <div class="hero-card reveal">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#0a0a1a,#0a1a3d);">🛡️</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Капітан Америка</h3>
+          <p class="hero-card-alias">Steve Rogers</p>
+          <p class="hero-card-desc">Суперсолдат з Другої Світової, символ свободи та незламного духу.</p>
+          <span class="hero-card-tag">Фаза 1</span>
+        </div>
+      </div>
+
+      <!-- Thor -->
+      <div class="hero-card reveal">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#1a1505,#3d3210);">⚡</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Тор</h3>
+          <p class="hero-card-alias">Thor Odinson</p>
+          <p class="hero-card-desc">Асгардський бог грому, володар молота Мйольнір, захисник Дев'яти Світів.</p>
+          <span class="hero-card-tag">Фаза 1</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- More button -->
+    <div style="text-align:center;margin-top:3rem;" class="reveal">
+      <a href="heroes.html" class="btn btn-secondary">Всі герої &nbsp;<i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+  <!-- END FEATURED HEROES -->
+
+  <!-- ===== VIDEO SECTION ===== -->
+  <section class="video-section">
+    <div class="section-header reveal">
+      <p class="section-tag">Кіновсесвіт Marvel</p>
+      <h2 class="section-title">Офіційний трейлер</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- YouTube Embed -->
+    <div class="video-wrapper reveal">
+      <iframe
+        src="https://www.youtube.com/embed/TwdemR6Vuo0"
+        title="Marvel Cinematic Universe Trailer"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+  <!-- END VIDEO -->
+
+  <!-- ===== MAP SECTION ===== -->
+  <section class="map-section">
+    <div class="section-header reveal">
+      <p class="section-tag">Локація</p>
+      <h2 class="section-title">Нью-Йорк — місто героїв</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Google Maps Embed — New York -->
+    <div class="map-wrapper reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.11976397066702!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1suk!2sua!4v1700000000000!5m2!1suk!2sua"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Нью-Йорк на карті">
+      </iframe>
+    </div>
+  </section>
+  <!-- END MAP -->
+
+  <!-- ===== WEATHER WIDGET ===== -->
+  <section style="padding:2rem;background:var(--dark);">
+    <div id="weather-widget" class="widget-bar">
+      <span class="widget-icon">🌆</span>
+      <div>
+        <div class="widget-label" id="widget-city-label">Нью-Йорк</div>
+        <div id="widget-temp-label" style="font-size:0.8rem;">Завантаження...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-logo">MARVEL</div>
+
+    <!-- Footer Navigation -->
+    <nav class="footer-nav">
+      <a href="index.html">Головна</a>
+      <a href="heroes.html">Герої</a>
+      <a href="movies.html">Фільми</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="author.html">Автор</a>
+    </nav>
+
+    <!-- Social Button -->
+    <div style="margin-bottom:1.5rem;">
+      <a href="https://www.instagram.com/marvelstudios/" target="_blank" class="social-btn">
+        <i class="fab fa-instagram"></i> &nbsp;Instagram Marvel
+      </a>
+    </div>
+
+    <!-- Copyright with Author Link -->
+    <p class="footer-copy">
+      &copy; 2025 Marvel Fan Site &mdash;
+      <a href="author.html">Студент Прізвище</a>
+      &nbsp;|&nbsp; Навчальний проєкт
+    </p>
+  </footer>
+  <!-- END FOOTER -->
+
+  <!-- Main Script -->
+  <script src="js/script.js"></script>
+  <script>
+    /* Weather widget fix for index.html */
+    const wCity = document.getElementById('widget-city-label');
+    const wTemp = document.getElementById('widget-temp-label');
+    const cities = [
+      { name: 'Нью-Йорк', icon: '🌆', temp: '18°C · Хмарно' },
+      { name: 'Wakanda', icon: '🌍', temp: '28°C · Сонячно' },
+      { name: 'Asgard', icon: '⚡', temp: '−5°C · Блискавки' },
+      { name: 'Stark Tower', icon: '🏙️', temp: '21°C · Ясно' },
+    ];
+    let ci = 0;
+    function updateW() {
+      const c = cities[ci % cities.length];
+      document.querySelector('#weather-widget .widget-icon').textContent = c.icon;
+      wCity.textContent = c.name;
+      wTemp.textContent = c.temp;
+      ci++;
+    }
+    updateW();
+    setInterval(updateW, 4000);
+  </script>
+</body>
+</html>

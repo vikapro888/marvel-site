@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page title -->
+  <title>Marvel Universe — Герої</title>
+  <meta name="description" content="Усі герої всесвіту Marvel — здібності, команди, фази.">
+  <!-- Favicon -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Page-specific styles */
+    .page-hero {
+      padding: 140px 2rem 5rem;
+      background:
+        radial-gradient(ellipse at 30% 60%, rgba(230,36,41,0.12) 0%, transparent 60%),
+        linear-gradient(180deg, #0a0a0a 0%, #160404 100%);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .page-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        -45deg, transparent, transparent 40px,
+        rgba(230,36,41,0.03) 40px, rgba(230,36,41,0.03) 41px
+      );
+    }
+
+    /* Filter tabs */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 3rem;
+    }
+
+    .filter-tab {
+      font-family: var(--font-title);
+      font-size: 0.95rem;
+      letter-spacing: 2px;
+      padding: 8px 22px;
+      border: 1px solid rgba(230,36,41,0.3);
+      background: transparent;
+      color: var(--gray-light);
+      cursor: pointer;
+      transition: var(--transition);
+      border-radius: 2px;
+    }
+
+    .filter-tab:hover,
+    .filter-tab.active {
+      background: var(--red);
+      color: white;
+      border-color: var(--red);
+      box-shadow: var(--shadow-red);
+    }
+
+    /* Bigger grid */
+    .heroes-grid-full {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .hero-card { cursor: pointer; }
+
+    /* Stats bars */
+    .stats { margin-top: 0.75rem; }
+    .stat-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 4px;
+      font-size: 0.75rem;
+      color: var(--gray);
+    }
+    .stat-label { width: 70px; flex-shrink: 0; }
+    .stat-bar {
+      flex: 1;
+      height: 4px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .stat-fill {
+      height: 100%;
+      background: var(--red);
+      border-radius: 2px;
+      transition: width 1s ease;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="logo-box">MARVEL</span></a>
+    <!-- Navigation -->
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Головна</a></li>
+        <li><a href="heroes.html" class="active"><i class="fas fa-mask"></i> Герої</a></li>
+        <li><a href="movies.html"><i class="fas fa-film"></i> Фільми</a></li>
+        <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+        <li><a href="author.html"><i class="fas fa-user"></i> Автор</a></li>
+      </ul>
+    </nav>
+    <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <p class="section-tag" style="position:relative;z-index:1;">Кіновсесвіт Marvel</p>
+    <h1 style="position:relative;z-index:1;"><span style="color:var(--red);">Герої</span> Всесвіту</h1>
+    <p style="color:var(--gray-light);max-width:500px;margin:1rem auto 0;position:relative;z-index:1;">
+      Дізнайся про легендарних захисників землі та всесвіту
+    </p>
+  </div>
+
+  <!-- ===== HEROES SECTION ===== -->
+  <section class="heroes-section">
+
+    <!-- Filter Tabs -->
+    <div class="filter-tabs reveal">
+      <button class="filter-tab active" data-filter="all">Всі</button>
+      <button class="filter-tab" data-filter="avengers">Месники</button>
+      <button class="filter-tab" data-filter="guardians">Вартові Галактики</button>
+      <button class="filter-tab" data-filter="xmen">Люди Х</button>
+    </div>
+
+    <!-- Heroes Full Grid -->
+    <div class="heroes-grid-full">
+
+      <!-- Iron Man -->
+      <div class="hero-card reveal" data-group="avengers">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#2a0a0a,#5a1010);">🦾</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Залізна Людина</h3>
+          <p class="hero-card-alias">Tony Stark</p>
+          <p class="hero-card-desc">Геніальний мільярдер у технологічній броні.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:85%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Інтелект</span><div class="stat-bar"><div class="stat-fill" style="width:98%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Швидкість</span><div class="stat-bar"><div class="stat-fill" style="width:75%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Месники</span>
+        </div>
+      </div>
+
+      <!-- Spider-Man -->
+      <div class="hero-card reveal" data-group="avengers">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#0a0a2a,#1a1a5a);">🕷️</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Людина-Павук</h3>
+          <p class="hero-card-alias">Peter Parker</p>
+          <p class="hero-card-desc">Підліток з надздібностями павука та павутиновими стрільцями.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:70%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Спритність</span><div class="stat-bar"><div class="stat-fill" style="width:95%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Інтелект</span><div class="stat-bar"><div class="stat-fill" style="width:88%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Месники</span>
+        </div>
+      </div>
+
+      <!-- Captain America -->
+      <div class="hero-card reveal" data-group="avengers">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#0a0a1a,#0a1a3d);">🛡️</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Капітан Америка</h3>
+          <p class="hero-card-alias">Steve Rogers</p>
+          <p class="hero-card-desc">Суперсолдат — ідеал сили, хоробрості та честі.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:80%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Витривал.</span><div class="stat-bar"><div class="stat-fill" style="width:92%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Лідерство</span><div class="stat-bar"><div class="stat-fill" style="width:99%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Месники</span>
+        </div>
+      </div>
+
+      <!-- Thor -->
+      <div class="hero-card reveal" data-group="avengers">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#1a1505,#3d3210);">⚡</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Тор</h3>
+          <p class="hero-card-alias">Thor Odinson</p>
+          <p class="hero-card-desc">Бог грому з Асгарду з молотом Мйольнір.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:96%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Магія</span><div class="stat-bar"><div class="stat-fill" style="width:80%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Швидкість</span><div class="stat-bar"><div class="stat-fill" style="width:85%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Месники</span>
+        </div>
+      </div>
+
+      <!-- Star-Lord -->
+      <div class="hero-card reveal" data-group="guardians">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#1a0a1a,#3d1050);">🌌</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Star-Lord</h3>
+          <p class="hero-card-alias">Peter Quill</p>
+          <p class="hero-card-desc">Лідер Вартових Галактики — напів-людина, напів-Небесний.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Стрільба</span><div class="stat-bar"><div class="stat-fill" style="width:82%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Харизма</span><div class="stat-bar"><div class="stat-fill" style="width:90%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:60%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Вартові</span>
+        </div>
+      </div>
+
+      <!-- Wolverine -->
+      <div class="hero-card reveal" data-group="xmen">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#1a1205,#3d2a0a);">🐺</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Росомаха</h3>
+          <p class="hero-card-alias">Logan / Wolverine</p>
+          <p class="hero-card-desc">Мутант з адамантієвими кігтями та регенеративним зціленням.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:78%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Зцілення</span><div class="stat-bar"><div class="stat-fill" style="width:97%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Бойове</span><div class="stat-bar"><div class="stat-fill" style="width:95%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Люди Х</span>
+        </div>
+      </div>
+
+      <!-- Black Panther -->
+      <div class="hero-card reveal" data-group="avengers">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#0a0a0a,#1a1a2a);">🐾</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Чорна Пантера</h3>
+          <p class="hero-card-alias">T'Challa</p>
+          <p class="hero-card-desc">Цар Ваканди у вібраніумному костюмі.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:80%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Спритність</span><div class="stat-bar"><div class="stat-fill" style="width:90%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Технол.</span><div class="stat-bar"><div class="stat-fill" style="width:85%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Месники</span>
+        </div>
+      </div>
+
+      <!-- Doctor Strange -->
+      <div class="hero-card reveal" data-group="avengers">
+        <div class="hero-card-img">
+          <div class="placeholder" style="background:linear-gradient(135deg,#050a1a,#0d1a3d);">🔮</div>
+        </div>
+        <div class="hero-card-info">
+          <h3 class="hero-card-name">Доктор Стрендж</h3>
+          <p class="hero-card-alias">Stephen Strange</p>
+          <p class="hero-card-desc">Верховний Маг, захисник Магічних Мистецтв та реальності.</p>
+          <div class="stats">
+            <div class="stat-row"><span class="stat-label">Магія</span><div class="stat-bar"><div class="stat-fill" style="width:99%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Інтелект</span><div class="stat-bar"><div class="stat-fill" style="width:95%"></div></div></div>
+            <div class="stat-row"><span class="stat-label">Сила</span><div class="stat-bar"><div class="stat-fill" style="width:55%"></div></div></div>
+          </div>
+          <span class="hero-card-tag">Месники</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-logo">MARVEL</div>
+    <nav class="footer-nav">
+      <a href="index.html">Головна</a>
+      <a href="heroes.html">Герої</a>
+      <a href="movies.html">Фільми</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="author.html">Автор</a>
+    </nav>
+    <div style="margin-bottom:1.5rem;">
+      <a href="https://www.instagram.com/marvelstudios/" target="_blank" class="social-btn">
+        <i class="fab fa-instagram"></i> &nbsp;Instagram Marvel
+      </a>
+    </div>
+    <p class="footer-copy">&copy; 2025 Marvel Fan Site &mdash; <a href="author.html">Студент Прізвище</a></p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+  <script>
+    /* Filter tabs logic */
+    const tabs = document.querySelectorAll('.filter-tab');
+    const cards = document.querySelectorAll('.hero-card[data-group]');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const filter = tab.dataset.filter;
+        cards.forEach(card => {
+          const show = filter === 'all' || card.dataset.group === filter;
+          card.style.display = show ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

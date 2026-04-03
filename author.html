@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Page title -->
+  <title>Marvel Universe — Автор</title>
+  <meta name="description" content="Сторінка автора Marvel Fan Site.">
+  <!-- Favicon -->
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Page hero */
+    .page-hero {
+      padding: 140px 2rem 5rem;
+      background:
+        radial-gradient(ellipse at 60% 40%, rgba(230,36,41,0.12) 0%, transparent 60%),
+        linear-gradient(180deg, #0a0a0a 0%, #160404 100%);
+      text-align: center;
+    }
+
+    /* Skills section */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 1rem;
+      max-width: 700px;
+      margin: 0 auto 2rem;
+    }
+
+    .skill-item {
+      background: var(--dark2);
+      border: 1px solid rgba(230,36,41,0.15);
+      padding: 1rem;
+      border-radius: 4px;
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .skill-item:hover {
+      border-color: var(--red);
+      box-shadow: 0 4px 15px rgba(230,36,41,0.15);
+    }
+
+    .skill-icon { font-size: 1.75rem; margin-bottom: 0.5rem; }
+
+    .skill-name {
+      font-family: var(--font-title);
+      font-size: 1rem;
+      letter-spacing: 1px;
+      color: var(--white);
+      margin-bottom: 0.25rem;
+    }
+
+    .skill-level {
+      height: 3px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 2px;
+      margin-top: 0.5rem;
+      overflow: hidden;
+    }
+
+    .skill-level-fill {
+      height: 100%;
+      background: var(--red);
+      border-radius: 2px;
+    }
+
+    /* Contact form */
+    .contact-form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+
+    .form-label {
+      font-family: var(--font-title);
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      color: var(--gray-light);
+    }
+
+    .form-input,
+    .form-textarea {
+      background: var(--dark2);
+      border: 1px solid rgba(230,36,41,0.2);
+      color: var(--white);
+      padding: 12px 16px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      border-radius: 2px;
+      outline: none;
+      transition: var(--transition);
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--red);
+      box-shadow: 0 0 10px rgba(230,36,41,0.15);
+    }
+
+    .form-textarea { resize: vertical; min-height: 120px; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <a href="index.html" class="logo"><span class="logo-box">MARVEL</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Головна</a></li>
+        <li><a href="heroes.html"><i class="fas fa-mask"></i> Герої</a></li>
+        <li><a href="movies.html"><i class="fas fa-film"></i> Фільми</a></li>
+        <li><a href="gallery.html"><i class="fas fa-images"></i> Галерея</a></li>
+        <li><a href="author.html" class="active"><i class="fas fa-user"></i> Автор</a></li>
+      </ul>
+    </nav>
+    <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </header>
+
+  <!-- ===== PAGE HERO ===== -->
+  <div class="page-hero">
+    <p class="section-tag">Про розробника</p>
+    <h1><span style="color:var(--red);">Автор</span> Сайту</h1>
+  </div>
+
+  <!-- ===== AUTHOR CARD ===== -->
+  <section class="author-section" style="padding:4rem 2rem;">
+    <div class="author-card reveal">
+
+      <!-- Avatar — замінити на власне фото -->
+      <div class="author-avatar">
+        🧑‍💻
+        <!-- 
+          ТУТ ВСТАВТЕ СВОЄ ФОТО:
+          <img src="photo/avatar.jpg" alt="Фото автора" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+        -->
+      </div>
+
+      <div>
+        <!-- Замінити на своє прізвище -->
+        <h2 class="author-name">Прізвище І.О.</h2>
+        <p class="author-role">Веб-розробник · Студент</p>
+        <p class="author-bio">
+          Привіт! Я студент спеціальності "Веб-розробка", великий фанат всесвіту Marvel
+          і людина, яка вірить, що хороший код — це теж вид супергеройства.
+          Цей сайт — мій навчальний проєкт, в якому я поєднав пристрасть до Marvel
+          та навички веб-розробки.
+        </p>
+
+        <!-- Social links -->
+        <div class="author-social">
+          <a href="https://github.com/" target="_blank" class="social-btn">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="https://www.instagram.com/" target="_blank" class="social-btn">
+            <i class="fab fa-instagram"></i> Instagram
+          </a>
+          <a href="mailto:student@example.com" class="social-btn">
+            <i class="fas fa-envelope"></i> Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section style="background:var(--black);padding:4rem 2rem;">
+    <div class="section-header reveal">
+      <p class="section-tag">Технології</p>
+      <h2 class="section-title">Мої навички</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-item reveal">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-level"><div class="skill-level-fill" style="width:90%"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-level"><div class="skill-level-fill" style="width:80%"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">⚙️</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-level"><div class="skill-level-fill" style="width:65%"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">📱</div>
+        <div class="skill-name">Адаптивність</div>
+        <div class="skill-level"><div class="skill-level-fill" style="width:75%"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">🗃️</div>
+        <div class="skill-name">MySQL</div>
+        <div class="skill-level"><div class="skill-level-fill" style="width:55%"></div></div>
+      </div>
+      <div class="skill-item reveal">
+        <div class="skill-icon">🐙</div>
+        <div class="skill-name">Git</div>
+        <div class="skill-level"><div class="skill-level-fill" style="width:60%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT FORM ===== -->
+  <section style="background:var(--dark);padding:4rem 2rem;">
+    <div class="section-header reveal">
+      <p class="section-tag">Зв'язок</p>
+      <h2 class="section-title">Написати мені</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <form class="contact-form reveal" onsubmit="handleForm(event)">
+      <div class="form-group">
+        <label class="form-label" for="name">Ваше ім'я</label>
+        <input class="form-input" type="text" id="name" name="name" placeholder="Tony Stark" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Email</label>
+        <input class="form-input" type="email" id="email" name="email" placeholder="tony@stark.com" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Повідомлення</label>
+        <textarea class="form-textarea" id="message" name="message" placeholder="Ваше повідомлення..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="align-self:flex-start;">
+        <i class="fas fa-paper-plane"></i> &nbsp;Надіслати
+      </button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-logo">MARVEL</div>
+    <nav class="footer-nav">
+      <a href="index.html">Головна</a>
+      <a href="heroes.html">Герої</a>
+      <a href="movies.html">Фільми</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="author.html">Автор</a>
+    </nav>
+    <div style="margin-bottom:1.5rem;">
+      <a href="https://www.instagram.com/marvelstudios/" target="_blank" class="social-btn">
+        <i class="fab fa-instagram"></i> &nbsp;Instagram Marvel
+      </a>
+    </div>
+    <!-- Copyright with author link -->
+    <p class="footer-copy">
+      &copy; 2025 Marvel Fan Site &mdash;
+      <a href="author.html">Студент Прізвище</a>
+      &nbsp;|&nbsp; Навчальний проєкт
+    </p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/script.js"></script>
+  <script>
+    function handleForm(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      alert(`Дякую, ${name}! Повідомлення відправлено (демо-режим).`);
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
